@@ -1,4 +1,4 @@
-1. test_content.md (Random Test Data File)
+1) test_content.md (Random Test Data File)
 Purpose
 
 This file provides mock or placeholder content useful for:
